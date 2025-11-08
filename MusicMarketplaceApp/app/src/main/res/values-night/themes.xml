@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MusicMarketplaceApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand colors -->
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryContainer">@color/purple_500</item>
+        <item name="colorSecondary">@color/teal_200</item>
+
+        <!-- Dark appearance -->
+        <item name="colorSurface">@android:color/black</item>
+        <item name="colorOnSurface">@android:color/white</item>
+        <item name="backgroundColor">@android:color/black</item>
+        <item name="colorOnBackground">@android:color/white</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/purple_500</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+
+        <!-- App window -->
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

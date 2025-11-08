@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MusicMarketplaceApp</string>
+    <string-array name="roles_array">
+        <item>Buyer</item>
+        <item>Seller</item>
+        <item>Admin</item>
+    </string-array>
+</resources>
